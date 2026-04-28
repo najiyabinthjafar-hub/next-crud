@@ -1,0 +1,6 @@
+{
+  "/(main)/page": "app/(main)/page.js",
+  "/api/users/route": "app/api/users/route.js",
+  "/crud/add/page": "app/crud/add/page.js",
+  "/crud/page": "app/crud/page.js"
+}

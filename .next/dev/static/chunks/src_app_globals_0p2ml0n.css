@@ -1,0 +1,206 @@
+/* [project]/src/app/globals.css [app-client] (css) */
+body {
+  color: #1f2937;
+  background: linear-gradient(135deg, #eef2ff, #fdf2f8);
+  margin: 0;
+  font-family: Inter, Arial, Helvetica, sans-serif;
+}
+
+html, body {
+  height: 100%;
+}
+
+.page {
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  padding: 40px 20px;
+  display: flex;
+}
+
+.header {
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  max-width: 900px;
+  margin-bottom: 25px;
+  display: flex;
+}
+
+.title {
+  letter-spacing: .5px;
+  font-size: 30px;
+  font-weight: 700;
+}
+
+.container {
+  width: 100%;
+  max-width: 900px;
+}
+
+.card {
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  background: #ffffffe6;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  padding: 20px;
+  transition: transform .2s, box-shadow .2s;
+  box-shadow: 0 10px 25px #00000014;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 15px 30px #0000001f;
+}
+
+.formCard {
+  text-align: center;
+  background: #fff;
+  border-radius: 16px;
+  width: 100%;
+  max-width: 420px;
+  padding: 30px;
+  box-shadow: 0 15px 30px #0000001a;
+}
+
+form {
+  flex-direction: column;
+  gap: 14px;
+  display: flex;
+}
+
+input {
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  outline: none;
+  padding: 12px;
+  transition: all .2s;
+}
+
+input:focus {
+  border-color: #6366f1;
+  box-shadow: 0 0 0 3px #6366f133;
+}
+
+button {
+  color: #fff;
+  cursor: pointer;
+  background: linear-gradient(to right, #6366f1, #8b5cf6);
+  border: none;
+  border-radius: 10px;
+  padding: 12px;
+  font-weight: 600;
+  transition: all .2s;
+}
+
+button:hover {
+  transform: scale(1.03);
+  box-shadow: 0 8px 20px #6366f14d;
+}
+
+.addBtn {
+  color: #fff;
+  background: linear-gradient(to right, #6366f1, #8b5cf6);
+  border-radius: 8px;
+  padding: 10px 18px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: all .2s;
+}
+
+.addBtn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px #6366f14d;
+}
+
+.userList {
+  flex-direction: column;
+  gap: 16px;
+  display: flex;
+}
+
+.userCard {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px;
+  transition: all .2s;
+  display: flex;
+}
+
+.userCard:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px #00000014;
+}
+
+.userName {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.userEmail {
+  color: #6b7280;
+  margin-top: 3px;
+  font-size: 14px;
+}
+
+.actions {
+  gap: 10px;
+  display: flex;
+}
+
+.editBtn {
+  color: #fff;
+  background: #f59e0b;
+  border-radius: 8px;
+  padding: 6px 12px;
+  font-size: 13px;
+  text-decoration: none;
+  transition: all .2s;
+}
+
+.editBtn:hover {
+  background: #d97706;
+  transform: scale(1.05);
+}
+
+.deleteBtn {
+  color: #fff;
+  cursor: pointer;
+  background: #ef4444;
+  border: none;
+  border-radius: 8px;
+  padding: 6px 12px;
+  transition: all .2s;
+}
+
+.deleteBtn:hover {
+  background: #dc2626;
+  transform: scale(1.05);
+}
+
+.backBtn {
+  color: #6366f1;
+  background: none;
+  border: 1px solid #6366f1;
+}
+
+.backBtn:hover {
+  color: #fff;
+  background: #6366f1;
+}
+
+.msg {
+  color: #6b7280;
+}
+
+.empty {
+  text-align: center;
+  color: #9ca3af;
+  margin-top: 40px;
+}
+
+/*# sourceMappingURL=src_app_globals_0p2ml0n.css.map*/

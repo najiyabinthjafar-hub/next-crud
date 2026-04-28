@@ -1,0 +1,4 @@
+{"timestamp":"00:00:01.282","source":"Server","level":"LOG","message":""}
+{"timestamp":"00:00:01.855","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
+{"timestamp":"00:00:03.009","source":"Server","level":"LOG","message":"MongoDB Connected ✅"}
+{"timestamp":"00:00:07.312","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
